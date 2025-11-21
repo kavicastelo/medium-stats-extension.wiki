@@ -36,3 +36,13 @@ Try increasing scroll speed:
 
 - Ensure browser is active (Chrome throttles background tabs)
 - Move the tab to foreground
+
+## ❗ Content script error: Could not establish connection. Receiving end does not exist.
+
+Possible reasons:
+
+- Medium SPA not correctly update the routes
+
+Try:
+
+- Reload the `/me/stats*` or `/me/stats/*` page and try again
